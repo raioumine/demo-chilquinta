@@ -1,0 +1,143 @@
+{
+  "app": {
+    "title": "Chilquinta Energía"
+  },
+  "nav": {
+    "general": "GENERAL",
+    "dashboard": "Dashboard",
+    "evaluations": "EVALUATIONS",
+    "myPending": "Pending Evaluations",
+    "myProgress": "My Results",
+    "careerPath": "Career Path",
+    "pipeline": "Talent Pipeline",
+    "profile": "My Profile",
+    "admin": "ADMIN",
+    "manageUsers": "Manage Users",
+    "configEvaluation": "Configure Evaluation",
+    "exportResults": "Export Results",
+    "bulkSend": "Bulk Send",
+    "pdfReport": "PDF Report",
+    "logout": "Logout"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light mode",
+    "dark": "Dark mode"
+  },
+  "login": {
+    "title": "Chilquinta Energía",
+    "subtitle": "Commercial Development Platform",
+    "username": "Username",
+    "password": "Password",
+    "button": "Sign In",
+    "forgotPassword": "Forgot your password?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "activeEvaluations": "Active Evaluations",
+    "participants": "Participants",
+    "completionRate": "Completion Rate",
+    "pending": "Pending",
+    "radarTitle": "Commercial Competencies",
+    "recentEvaluations": "Recent Evaluations",
+    "overallProgress": "Competency Progress"
+  },
+  "evaluations": {
+    "title": "My Pending Evaluations",
+    "self": "Self-Assessment",
+    "boss": "Boss",
+    "peer": "Peer",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "start": "Start",
+    "continue": "Continue",
+    "completed_label": "Completed"
+  },
+  "survey": {
+    "evaluating": "Evaluating",
+    "category": "Competency",
+    "question": "Question",
+    "of": "of",
+    "never": "Never",
+    "rarely": "Rarely",
+    "sometimes": "Sometimes",
+    "often": "Often",
+    "always": "Always",
+    "previous": "Previous",
+    "next": "Next",
+    "submit": "Submit Evaluation",
+    "completed": "Evaluation Completed!",
+    "completedMessage": "Your answers have been recorded successfully.",
+    "backToList": "Back to Evaluations"
+  },
+  "results": {
+    "title": "Results",
+    "radarTitle": "Self vs Team",
+    "selfLabel": "Self",
+    "teamLabel": "Team",
+    "competencyBreakdown": "Competency Breakdown",
+    "downloadExcel": "Download Excel",
+    "gap": "Gap"
+  },
+  "adminPanel": {
+    "title": "Admin Panel",
+    "users": "Users",
+    "uploadCsv": "Upload CSV/Excel",
+    "configRelationships": "Configure Relationships",
+    "name": "Name",
+    "email": "Email",
+    "role": "Role",
+    "channel": "Channel",
+    "assignments": "Assignments",
+    "actions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "addUser": "Add User",
+    "importUsers": "Import Users",
+    "selectFile": "Select File"
+  },
+  "categories": {
+    "prospecting": "Prospecting & Pipeline",
+    "discovery": "Diagnosis & Discovery",
+    "valuePositioning": "Value Proposition",
+    "objectionHandling": "Objection Handling",
+    "negotiationClosing": "Negotiation & Closing",
+    "accountManagement": "Account Management",
+    "dataDiscipline": "Data Discipline",
+    "voluntadGanar": "Results Commitment"
+  },
+  "careerPath": {
+    "title": "Career Path",
+    "subtitle": "Your professional growth path at Chilquinta Energía",
+    "currentPosition": "Current Position",
+    "nextPosition": "Next Position",
+    "salesPath": "COMMERCIAL PATH",
+    "analyticsPath": "ANALYTICS PATH"
+  },
+  "pipeline": {
+    "title": "Talent Pipeline",
+    "subtitle": "Promotion Readiness",
+    "name": "Name",
+    "channel": "Channel",
+    "nextPosition": "Next Position",
+    "score": "Overall Avg",
+    "voluntad": "Commitment",
+    "readiness": "Readiness"
+  },
+  "profile": {
+    "title": "My Profile",
+    "generateAvatar": "Generate Professional Avatar",
+    "channel": "Channel",
+    "role": "Role",
+    "email": "Email",
+    "maturityLevel": "Maturity Level"
+  },
+  "levels": {
+    "1": "Initial",
+    "2": "Developing",
+    "3": "Competent",
+    "4": "Advanced",
+    "5": "Expert"
+  }
+}

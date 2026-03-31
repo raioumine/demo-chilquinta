@@ -1,0 +1,64 @@
+Categoría,Elemento,Descripción,Archivo(s) Modificado(s),Estado
+Branding,Logo DHL,Logo rojo con texto amarillo "DHL" en sidebar y login,src/components/layouts/Sidebar.tsx; src/app/login/page.tsx,Completado
+Branding,Colores DHL,Amarillo #FFCC00 (primario) + Rojo #D40511 (secundario) reemplazando cyan/purple,src/theme/tokens.ts; src/theme/semanticTokens.ts,Completado
+Branding,Rock & Roll Estética,Paleta rock (black gold crimson smoke leather) + gradientes oscuros,src/theme/tokens.ts; src/theme/semanticTokens.ts,Completado
+Branding,Título App,"SLNB — Sell Like Never Before en vez de Liderazgo 360",src/i18n/locales/es.json; src/i18n/locales/en.json; src/app/layout.tsx,Completado
+Branding,Metadata HTML,"Título y descripción actualizados a DHL SLNB",src/app/layout.tsx,Completado
+Modelo de Datos,Competencias SLNB,"8 competencias: Prospecting Discovery Value Positioning Objection Handling Negotiation & Closing Account Management Data Discipline Voluntad de Ganar",src/types/index.ts; src/services/mockData.ts,Completado
+Modelo de Datos,Canales Comerciales,"5 canales: Retail TSL FSE MAE BackOffice (reemplaza departamentos genéricos)",src/types/index.ts; src/services/mockData.ts,Completado
+Modelo de Datos,Comportamientos Observables,"23 comportamientos del Excel de DHL como preguntas de evaluación",src/services/mockData.ts,Completado
+Modelo de Datos,Niveles de Madurez,"5 niveles: Novato Básico Competente Avanzado Maestro (1-5)",src/types/index.ts,Completado
+Modelo de Datos,Career Path,"Retail→TSL→FSE→MAE→Liderazgo Comercial + path analítico BackOffice",src/types/index.ts,Completado
+Modelo de Datos,Pipeline de Talento,"Readiness para promoción: SHORT TERM MEDIUM TERM LONG TERM NOT READY",src/types/index.ts; src/services/mockData.ts,Completado
+Modelo de Datos,Usuarios Mock,"10 usuarios DHL con canales roles y emails @dhl.com",src/services/mockData.ts; src/store/profile-store.ts,Completado
+Modelo de Datos,Siguiente Posición,"Mapeo de siguiente posición por canal para pipeline",src/types/index.ts,Completado
+Página Nueva,Career Path (/career-path),"Visualización del path de ventas y analítico con indicador YOU ARE HERE",src/app/career-path/page.tsx,Completado
+Página Nueva,Career Path Header Rock,"Banner hero con gradiente oscuro rayos ⚡ y guitarra 🎸 tipografía gold",src/app/career-path/page.tsx,Completado
+Página Nueva,Career Path Steps,"5 pasos con íconos círculos activo/completado/pendiente y flechas",src/app/career-path/page.tsx,Completado
+Página Nueva,Pipeline (/pipeline),"Tabla de talento con readiness scores voluntad de ganar y siguiente posición",src/app/pipeline/page.tsx,Completado
+Página Nueva,Pipeline Summary Cards,"4 cards resumen por nivel de readiness con conteo",src/app/pipeline/page.tsx,Completado
+Página Nueva,Perfil (/perfil),"Página de perfil con info personal canal rol y resumen de competencias",src/app/perfil/page.tsx,Completado
+Página Nueva,Avatar Rock Generator,"6 estilos SVG: Punk Rocker Metal Head Glam Rock Classic Rock Grunge Rock Star",src/app/perfil/page.tsx,Completado
+Página Nueva,Avatar Picker,"Selector visual de estilos + botón Generar Avatar Rock con animación",src/app/perfil/page.tsx,Completado
+Página Nueva,Nivel de Madurez Visual,"Grid de 5 niveles con indicador del nivel actual del usuario",src/app/perfil/page.tsx,Completado
+Página Actualizada,Dashboard Admin,"KPIs con 8 competencias SLNB gradientes DHL botón Pipeline de Talento",src/app/page.tsx,Completado
+Página Actualizada,Dashboard Usuario,"Welcome banner con canal progreso y evaluaciones pendientes DHL branded",src/app/page.tsx,Completado
+Página Actualizada,Login,"Logo DHL gradiente rojo→amarillo placeholder @dhl.com",src/app/login/page.tsx,Completado
+Página Actualizada,Admin Panel,"Canales en vez de departamentos emails @dhl.com textos DHL SLNB",src/app/admin/page.tsx,Completado
+Componente Actualizado,Sidebar,"Logo DHL nav items nuevos (Career Path Pipeline Perfil) colores DHL",src/components/layouts/Sidebar.tsx,Completado
+Componente Actualizado,Header,"Profile switcher con colores rojo/amarillo DHL",src/components/layouts/Header.tsx,Completado
+Componente Actualizado,EvaluateeHeader,"department→channel gradiente DHL",src/components/features/survey/EvaluateeHeader.tsx,Completado
+Componente Actualizado,UsersTable,"department→channel filtro por canal colores DHL",src/components/features/admin/UsersTable.tsx,Completado
+Componente Actualizado,BackgroundBlobs,"Usa tokens semánticos — automáticamente toma colores DHL",src/components/atoms/BackgroundBlobs.tsx,Sin cambios (automático)
+Servicio Actualizado,evaluationService,"Funciona con 8 competencias SLNB y usuarios por canal",src/services/evaluationService.ts,Completado
+Servicio Actualizado,excelExport,"Export con 8 competencias canal en vez de departamento nombre DHL_SLNB",src/services/excelExport.ts,Completado
+Servicio Actualizado,mockData,"Pipeline mock labels por canal y competencia",src/services/mockData.ts,Completado
+i18n,Español,"Traducciones actualizadas con categorías SLNB career path pipeline perfil niveles",src/i18n/locales/es.json,Completado
+i18n,Inglés,"Traducciones actualizadas con categorías SLNB career path pipeline perfil levels",src/i18n/locales/en.json,Completado
+Tipos,types/index.ts,"Channel CompetencyCategory MaturityLevel ReadinessLevel PipelineEntry Skill Behavior",src/types/index.ts,Completado
+Tipos,types/evaluation.ts,"department→channel en interfaz User legacy",src/types/evaluation.ts,Completado
+Store,profile-store,"Perfiles DHL: Dana Martínez (admin MAE) Carlos Pérez (user Retail)",src/store/profile-store.ts,Completado
+Colores Globales,Componentes varios,"cyan→yellow purple→red en LikertButton SurveyCard Badge360 etc (15 archivos)",Múltiples componentes en src/components y src/app,Completado
+Hero Banner,Dashboard Admin Hero,"Imagen dhl_header_landing.png como banner full-width con overlay gradiente y texto Sell Like Never Before + Great Place to Sell badge",src/app/page.tsx,Completado
+Hero Banner,Career Path Hero,"Imagen dhl_career_path.png como header 320px con overlay gradiente y texto Career Path + badge DHL Express CSA",src/app/career-path/page.tsx,Completado
+Gráficos,Radar Chart Admin,"Recharts RadarChart real con 8 competencias SLNB comparando Autoevaluación vs Equipo con colores DHL",src/app/page.tsx,Completado
+Gráficos,Bar Chart por Canal,"Recharts BarChart con scores promedio por canal (Retail TSL FSE MAE BackOffice) con Cell component",src/app/page.tsx,Completado
+Gráficos,Pie Chart Pipeline,"Recharts PieChart donut con distribución de readiness (SHORT/MEDIUM/LONG/NOT READY) con colores semáforo",src/app/pipeline/page.tsx,Completado
+Gráficos,Radar Chart Perfil,"Recharts RadarChart individual en página de perfil con las 8 competencias del usuario",src/app/perfil/page.tsx,Completado
+Gráficos,Radar Chart Resultados,"Fix de ResponsiveContainer con height numérica fija y minH/minW para SSR correcto",src/app/resultados/page.tsx; src/components/features/dashboard/RadarChartPanel.tsx; src/components/features/results/CompetencyBreakdown.tsx,Completado
+Avatar,Gemini AI Avatar,"Imagen Gemini_Generated_Image como opción de avatar rock AI-generated en perfil con borde rojo y hover glow",src/app/perfil/page.tsx,Completado
+UX,Modo Light por Defecto,"defaultTheme cambiado de dark a light en ThemeProvider",src/app/providers.tsx,Completado
+UX,Navegación Separada Admin/User,"Admin ve: Dashboard Pipeline Gestionar Usuarios Envío Masivo Exportar Cargar Datos. User ve: Mi Panel Career Path Mi Perfil Evaluaciones Resultados. Sin overlap",src/components/layouts/Sidebar.tsx,Completado
+UX,Role Switch con Navegación,"Al cambiar entre Admin/Colaborador navega automáticamente a / (home) mostrando el dashboard correcto",src/components/layouts/Sidebar.tsx; src/components/layouts/Header.tsx,Completado
+UX,Persistencia de Rol,"Rol se guarda en localStorage (key: dhl-slnb-profile-role) para sobrevivir navegación y recarga en static export",src/store/profile-store.ts,Completado
+UX,Hydration Guard,"ProfileProvider espera hidratación de localStorage antes de renderizar hijos para evitar flash de rol incorrecto",src/store/profile-store.ts,Completado
+Admin,Tab Cargar Datos,"Nueva tab upload en admin con zona drag & drop para Excel/CSV tabla de formato esperado (Canal Competencia Habilidad Comportamiento Eval) y botones descargar plantilla",src/app/admin/page.tsx,Completado
+Dashboard User,Hero Rockstar,"Banner con imagen DHL saludo personalizado Hola Carlos! 🤘 mensaje Tu camino al estrellato comercial score general y badges de canal/rol",src/app/page.tsx,Completado
+Dashboard User,Career Path Épico,"Header con imagen dhl_career_path.png 5 niveles con emojis guitarra (🎸🎤🔥⚡👑) animación pulse en nivel actual flechas animadas bounce",src/app/page.tsx,Completado
+Dashboard User,Simular Carrera,"Botón 🚀 Simular mi Carrera Profesional que abre panel con tips específicos por posición navegación entre niveles animación fadeSlideUp",src/app/page.tsx,Completado
+Dashboard User,Score General Visual,"Círculo grande con gradiente rojo→amarillo mostrando score promedio de 8 competencias con badge de nivel (Competente)",src/app/page.tsx,Completado
+Animaciones,CSS Animations,"Keyframes pulse bounce-right fadeSlideUp glow shake para wow factor en career path y UI general",src/app/globals.css,Completado
+Deploy,Static Export Config,"trailingSlash: true en next.config.ts para generar /page/index.html compatible con Amplify",next.config.ts,Completado
+Deploy,AWS Amplify,"App desplegada como static site en AWS Amplify con SPA rewrite rules. URL: https://main.d2wcc2ytvgjk4.amplifyapp.com",AWS Amplify Console,Completado
+Fix,Charts SSR,"ResponsiveContainer con height numérica fija (no porcentaje) + minH/minW en containers para evitar width/height -1 en SSR",Múltiples archivos de charts,Completado
+Fix,BarChart Cell,"Reemplazo de <rect> por <Cell> (componente correcto de Recharts) para colores por barra",src/app/page.tsx,Completado

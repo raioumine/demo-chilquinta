@@ -1,0 +1,143 @@
+{
+  "app": {
+    "title": "Chilquinta Energía"
+  },
+  "nav": {
+    "general": "GENERAL",
+    "dashboard": "Dashboard",
+    "evaluations": "EVALUACIONES",
+    "myPending": "Evaluaciones Pendientes",
+    "myProgress": "Mis Resultados",
+    "careerPath": "Plan de Carrera",
+    "pipeline": "Pipeline de Talento",
+    "profile": "Mi Perfil",
+    "admin": "ADMIN",
+    "manageUsers": "Gestionar Usuarios",
+    "configEvaluation": "Configurar Evaluación",
+    "exportResults": "Exportar Resultados",
+    "bulkSend": "Envío Masivo",
+    "pdfReport": "Informe PDF",
+    "logout": "Cerrar Sesión"
+  },
+  "theme": {
+    "toggle": "Cambiar tema",
+    "light": "Modo claro",
+    "dark": "Modo oscuro"
+  },
+  "login": {
+    "title": "Chilquinta Energía",
+    "subtitle": "Plataforma de Desarrollo Comercial",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "button": "Iniciar Sesión",
+    "forgotPassword": "¿Olvidaste tu contraseña?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "activeEvaluations": "Evaluaciones Activas",
+    "participants": "Participantes",
+    "completionRate": "Tasa de Completitud",
+    "pending": "Pendientes",
+    "radarTitle": "Competencias Comerciales",
+    "recentEvaluations": "Evaluaciones Recientes",
+    "overallProgress": "Progreso por Competencia"
+  },
+  "evaluations": {
+    "title": "Mis Evaluaciones Pendientes",
+    "self": "Autoevaluación",
+    "boss": "Jefatura",
+    "peer": "Par",
+    "pending": "Pendiente",
+    "inProgress": "En Progreso",
+    "completed": "Completada",
+    "start": "Comenzar",
+    "continue": "Continuar",
+    "completed_label": "Completada"
+  },
+  "survey": {
+    "evaluating": "Evaluando a",
+    "category": "Competencia",
+    "question": "Pregunta",
+    "of": "de",
+    "never": "Nunca",
+    "rarely": "Rara vez",
+    "sometimes": "A veces",
+    "often": "Frecuentemente",
+    "always": "Siempre",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "submit": "Enviar Evaluación",
+    "completed": "¡Evaluación Completada!",
+    "completedMessage": "Tus respuestas han sido registradas exitosamente.",
+    "backToList": "Volver a Evaluaciones"
+  },
+  "results": {
+    "title": "Resultados",
+    "radarTitle": "Autoevaluación vs Equipo",
+    "selfLabel": "Autoevaluación",
+    "teamLabel": "Equipo",
+    "competencyBreakdown": "Desglose por Competencia",
+    "downloadExcel": "Descargar Excel",
+    "gap": "Brecha"
+  },
+  "adminPanel": {
+    "title": "Panel de Administración",
+    "users": "Usuarios",
+    "uploadCsv": "Cargar CSV/Excel",
+    "configRelationships": "Configurar Relaciones",
+    "name": "Nombre",
+    "email": "Correo",
+    "role": "Rol",
+    "channel": "Canal",
+    "assignments": "Asignaciones",
+    "actions": "Acciones",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "addUser": "Agregar Usuario",
+    "importUsers": "Importar Usuarios",
+    "selectFile": "Seleccionar Archivo"
+  },
+  "categories": {
+    "prospecting": "Prospección y Pipeline",
+    "discovery": "Diagnóstico y Levantamiento",
+    "valuePositioning": "Propuesta de Valor",
+    "objectionHandling": "Manejo de Objeciones",
+    "negotiationClosing": "Negociación y Cierre",
+    "accountManagement": "Gestión de Cuentas",
+    "dataDiscipline": "Disciplina de Datos",
+    "voluntadGanar": "Compromiso con Resultados"
+  },
+  "careerPath": {
+    "title": "Plan de Carrera",
+    "subtitle": "Tu ruta de crecimiento profesional en Chilquinta Energía",
+    "currentPosition": "Posición Actual",
+    "nextPosition": "Siguiente Posición",
+    "salesPath": "RUTA COMERCIAL",
+    "analyticsPath": "RUTA ANALÍTICA"
+  },
+  "pipeline": {
+    "title": "Pipeline de Talento",
+    "subtitle": "Disposición para Promoción",
+    "name": "Nombre",
+    "channel": "Canal",
+    "nextPosition": "Siguiente Posición",
+    "score": "Prom. Gral",
+    "voluntad": "Compromiso",
+    "readiness": "Disposición"
+  },
+  "profile": {
+    "title": "Mi Perfil",
+    "generateAvatar": "Generar Avatar Profesional",
+    "channel": "Canal",
+    "role": "Rol",
+    "email": "Correo",
+    "maturityLevel": "Nivel de Madurez"
+  },
+  "levels": {
+    "1": "Inicial",
+    "2": "En Desarrollo",
+    "3": "Competente",
+    "4": "Avanzado",
+    "5": "Experto"
+  }
+}
